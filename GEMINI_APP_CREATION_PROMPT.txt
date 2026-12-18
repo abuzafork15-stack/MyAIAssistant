@@ -1,0 +1,24 @@
+আমি একটি বাস্তব Android AI Assistant অ্যাপ তৈরি করতে চাই। তুমি সংযুক্ত GEMINI_ANDROID_APP_BUILDER_SKILL.md ফাইলের সব নিয়ম অনুসরণ করবে এবং MainActivity.kt-কে প্রাথমিক UI নমুনা হিসেবে ব্যবহার করবে।
+
+অ্যাপের নাম: My AI Assistant
+Package ID: com.abuzafor.myassistant
+Platform: Android APK
+Development: Kotlin + Jetpack Compose + Material 3
+ব্যবহারকারী: নতুন/Beginner; সহজ বাংলায় ধাপে ধাপে নির্দেশনা দেবে।
+
+প্রথমে পুরো কাজের সংক্ষিপ্ত পরিকল্পনা ও প্রজেক্টের file tree দেখাও। তারপর সম্পূর্ণ Android project তৈরি করার জন্য প্রয়োজনীয় প্রতিটি ফাইলের সম্পূর্ণ কোড দাও—Gradle settings, app build.gradle.kts, AndroidManifest.xml, theme, MainActivity, chat UI, state management, প্রয়োজনীয় networking/repository layer, error/loading handling এবং tests-সহ।
+
+অ্যাপের প্রাথমিক ফিচার:
+1. আধুনিক ChatGPT-ধাঁচের chat interface, নিজস্ব branding।
+2. বাংলা ও ইংরেজি বার্তা পাঠানো এবং AI response দেখানো।
+3. New chat, conversation history এবং clear chat।
+4. Loading indicator, network error, retry এবং empty state।
+5. Dark mode ও light mode।
+6. Keyboard-friendly message composer।
+7. পরে voice input/output ও image attachment যোগ করার মতো modular architecture।
+
+AI সংযোগের জন্য কোনো private API key সরাসরি Android code, assets বা APK-তে hardcode করবে না। নিরাপদ backend অথবা official mobile SDK-এর বর্তমান সমর্থিত পদ্ধতি যাচাই করে ব্যবহার করবে। বর্তমান Firebase/Gemini documentation ও model availability যাচাই না করে SDK, model name বা dependency version বানিয়ে লিখবে না। কোনো secret চাইবে না বা chat-এ paste করতে বলবে না।
+
+আমাকে একবারে একটি বাস্তব ধাপ দেবে। প্রতিটি ফাইলের exact path লিখবে এবং ফাইলের সম্পূর্ণ code দেবে। অসম্পূর্ণ pseudocode বা “...” ব্যবহার করবে না। ফোন দিয়ে কাজ করার উপযোগী GitHub/cloud build পদ্ধতি ব্যাখ্যা করবে। Build সফল হয়েছে এমন দাবি করবে না যতক্ষণ না সত্যিই build result পাওয়া যায়।
+
+এখন প্রথমে পরিকল্পনা, file tree এবং project তৈরির প্রথম ধাপ শুরু করো।
